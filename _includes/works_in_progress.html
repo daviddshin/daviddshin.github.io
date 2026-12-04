@@ -27,7 +27,7 @@
       <a href="{{ work.pdf }}" target="_blank">[Paper]</a>
       {% endif %}
       {% if work.Presentation %}
-      <a href="#" onclick="toggleAbstract('wipPresentation{{ forloop.index }}'); return false;">[Presentation]</a>
+      <a href="#" onclick="toggleAbstract('wipPresentation{{ forloop.index }}'); return false;">[Presented at]</a>
       <p id="wipPresentation{{ forloop.index }}" style="display:none;">
         {{ work.Presentation }}
       </p>
