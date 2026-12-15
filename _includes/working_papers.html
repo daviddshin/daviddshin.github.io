@@ -22,6 +22,9 @@
       {% if paper.pdf %}
       <a href="{{ paper.pdf }}" target="_blank">[Paper]</a>
       {% endif %}
+      {% if paper.ssrn %}
+      <a href="{{ paper.ssrn }}" target="_blank">[SSRN]</a>
+      {% endif %}
       {% if paper.Presentation %}
       <a href="#" onclick="toggleAbstract('wpPresentation{{ forloop.index }}'); return false;">[Presented at]</a>
       <p id="wpPresentation{{ forloop.index }}" style="display:none;">
